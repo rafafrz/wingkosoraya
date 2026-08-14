@@ -14,4 +14,6 @@ ENV LOG_CHANNEL stderr
 
 ENV COMPOSER_ALLOW_SUPERUSER 1
 
+RUN touch /var/www/html/database/database.sqlite
+
 CMD ["/start.sh"]
